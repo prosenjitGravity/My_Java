@@ -13,6 +13,7 @@ public class AscendingSort {
         }
     }
     static int[] ascending(int array[]){
+//        System.out.println("The array is : "+array);
         for (int i = 0; i < array.length; i++) {
             for (int j = 0; j < array.length - i - 1; j++) {
                 if (array[j] > array[j + 1]) {

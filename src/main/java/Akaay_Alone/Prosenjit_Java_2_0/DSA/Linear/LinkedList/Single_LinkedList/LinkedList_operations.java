@@ -96,6 +96,21 @@ public class LinkedList_operations {
         System.out.println("total : " + sum);
     }
 
+    public void reverseList() {
+        Node prev =null;
+        Node curr = head;
+        Node next = null;
+        System.out.println("reverse list");
+        while(curr != null){;
+
+            next =curr.next;
+            curr.next = prev;
+            prev =curr;
+            curr = next;
+        }
+        head = prev ;
+    }
+
 
     public void printList() {
         Node currentNode = head;
@@ -119,6 +134,7 @@ public class LinkedList_operations {
         System.out.println("press 'pl' for print list value");
         System.out.println("press 'df' for delete first node");
         System.out.println("press 'dl' for delete last node");
+        System.out.println("press 'rl' for reverse List");
         System.out.println("press 'qt' Quite LinkedList Program");
         System.out.println("press 'sm' for sum all value of the list");
         String op;
@@ -159,6 +175,9 @@ public class LinkedList_operations {
                     System.out.println("Enter data : ");
                     int index = Integer.parseInt(predator.readLine());
                     delete_specificPosition(index);
+                    break;
+                case "rl":
+                    reverseList();
                     break;
                 case "qt":
                     System.out.println("Quite LinkedList Program");

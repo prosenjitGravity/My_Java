@@ -7,7 +7,7 @@ public class Student {
     long _salary;
     String _address;
 
-//    public Student(int _id, String _name, String _company, long _salary, String _address) {
+//    public Student(int _id, String _name, String _company, long  , String _address) {
 //        this._id = _id;
 //        this._name = _name;
 //        this._company = _company;
